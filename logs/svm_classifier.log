@@ -1,0 +1,18 @@
+INFO: Loading IRIS dataset
+INFO: Train size: 105, Test size: 45
+INFO: Training QP-SVM (OvR)
+INFO: Training binary SVM 1/3 for class 'setosa'
+INFO: Training binary SVM 2/3 for class 'versicolor'
+INFO: Training binary SVM 3/3 for class 'virginica'
+INFO: Training sklearn SVC
+INFO: QP-SVM: 0.8444, sklearn SVC: 0.9111
+INFO: Displaying visualization
+INFO: Loading IRIS dataset
+INFO: Train size: 105, Test size: 45
+INFO: Training QP-SVM (OvR)
+INFO: Training binary SVM 1/3 for class 'setosa'
+INFO: Training binary SVM 2/3 for class 'versicolor'
+INFO: Training binary SVM 3/3 for class 'virginica'
+INFO: Training sklearn SVC
+INFO: QP-SVM: 0.8444, sklearn SVC: 0.9111
+INFO: Displaying visualization
